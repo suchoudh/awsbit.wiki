@@ -510,4 +510,113 @@ fi
 rahu@rahu:~/0del/_working/sunilawsbit/awsbit$ cat LinuxVspowershelll.txt 
 https://ss64.com/ps/rahu@rahu:~/0del/_working/sunilawsbit/awsbit$ 
 
-# 
+# python samples list 
+rahu@rahu:~/0del/_working/sunilawsbit/awsbit$ cat  pyhton_samples_list_dict_tuple_files_module.txt
+
+List:
+
+import os
+fulldirs = os.listdir("C:\Program Files")
+print type(fulldirs)
+for ff in fulldirs:
+    print ff
+
+Tuple:
+
+months = ('January','February','March','April','May','June','July','August','September','October','November','  December')
+
+print months[0]
+print type(months)
+
+
+Directionary :
+
+phonebook = {'Andrew Parson':8806336, 'Emily Everett':6784346, 'Peter Power':7658344, 'Lewis Lame':1122345}
+print type(phonebook)
+print phonebook['Peter Power']
+for key, value in phonebook.iteritems():
+    print key
+    print value
+
+
+Files:
+
+strparamsfile = "C:\Python27\README.txt"
+with open(strparamsfile, 'r') as file :
+  filedata = file.read()
+  print filedata
+
+
+# Replace the target string
+filedata = filedata.replace('xyz', 'abc')
+
+# Write the file out again
+with open(strparamsfile, 'w') as file:
+  file.write(filedata)
+
+
+Modules & Functions:
+
+Create a file called as testkelly.py
+
+def add(x, y):
+	    print "we are calling the addition function"
+	    return x + y
+
+def sub(x, y):
+	    print "we are calling the sub function"
+	    return x - y
+
+def divide(x, y):
+	    print "we are calling the addition function"
+	    return x / y
+
+Then type --> import testkelly
+
+print testkelly.add(3,7)
+
+# iam user permission 
+cat S3_iamuser_permission_policy.txt
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "Example permissions",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::468719736074:root"
+            },
+            "Action": [
+                "s3:GetBucketLocation",
+                "s3:ListBucket"
+            ],
+            "Resource": "arn:aws:s3:::testawskumar"
+        }
+    ]
+}
+
+
+# SQS 
+cat SQS.txt 
+
+import json
+import boto3
+from boto3.session import Session
+
+
+session = Session(aws_access_key_id='',
+                      aws_secret_access_key='',
+                      region_name='us-east-1')
+
+sqs = boto3.resource('sqs',region_name='us-east-1')
+
+queue_url = 'https://sqs.us-east-1.amazonaws.com/416227743233/learn'
+
+queue = sqs.get_queue_by_name(QueueName='learn')
+
+# Create a new message
+response = queue.send_message(MessageBody='Hello Kelly!')
+
+
+
+
