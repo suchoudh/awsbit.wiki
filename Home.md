@@ -5,7 +5,9 @@ This is a new begining
 
 What do we want to do with awsbit here. --> 
 
-Whats new with AWS 
-https://aws.amazon.com/new/?whats-new-content-all.sort-by=item.additionalFields.postDateTime&whats-new-content-all.sort-order=desc&wn-featured-announcements.sort-by=item.additionalFields.numericSort&wn-featured-announcements.sort-order=asc
+
+History of AWS https://www.awsgeek.com/AWS-History/ 
+
+Whats new with AWS  https://aws.amazon.com/new/?whats-new-content-all.sort-by=item.additionalFields.postDateTime&whats-new-content-all.sort-order=desc&wn-featured-announcements.sort-by=item.additionalFields.numericSort&wn-featured-announcements.sort-order=asc
 
 Jeff Barr  : - https://aws.amazon.com/blogs/aws/author/jbarr/
