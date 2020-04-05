@@ -5,6 +5,8 @@ This is a new begining
 
 What do we want to do with awsbit here. --> 
 
+Datasets in every field--- > 
+https://github.com/awesomedata/awesome-public-datasets 
 AWS datasets https://registry.opendata.aws/ 
 
 History of AWS https://www.awsgeek.com/AWS-History/ 
