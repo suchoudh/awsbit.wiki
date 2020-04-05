@@ -5,6 +5,7 @@ This is a new begining
 
 What do we want to do with awsbit here. --> 
 
+AWS datasets https://registry.opendata.aws/ 
 
 History of AWS https://www.awsgeek.com/AWS-History/ 
 
