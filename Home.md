@@ -2,7 +2,8 @@ Welcome to the awsbit wiki!
 Wikis provide a place in your repository to lay out the roadmap of your project, show the current status, and document software better, together. 
 
 This is a new begining
-
+https://github.com/rclone/rclone # for syncing various clouds.similar to rsync  
+ 
 What do we want to do with awsbit here. --> 
 # Cost Calculator
 https://www.duckbillgroup.com/aws-super-simple-storage-calculator/
