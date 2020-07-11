@@ -24,3 +24,10 @@ https://caylent.com/serverless-ci-cd-on-the-aws-cloud
  https://milapneupane.com.np/category/aws/
 ## Jeff Barr  
 : - https://aws.amazon.com/blogs/aws/author/jbarr/
+
+## pralay provided 
+ https://www.youtube.com/playlist?list=PLxzKY3wu0_FLyzxPid-eKPojeb92xsjL4
+ https://www.youtube.com/playlist?list=PLxzKY3wu0_FIjhG_6Qyisxk1GccjHV2Fz
+https://www.youtube.com/playlist?list=PLBGx66SQNZ8a_y_CMLHchyHz_R6-6i-i_
+ https://www.youtube.com/playlist?list=PLCbzEkWetVXwfPtrQ8CFFEeWFSkIMGuDO
+ https://www.youtube.com/playlist?list=PL9JhaNh5QrVkXwBWfkM1fGI-qxGM-vXGy
