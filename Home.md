@@ -19,6 +19,8 @@ AWS datasets https://registry.opendata.aws/
 https://aws.amazon.com/new/?whats-new-content-all.sort-by=item.additionalFields.postDateTime&whats-new-content-all.sort-order=desc&wn-featured-announcements.sort-by=item.additionalFields.numericSort&wn-featured-announcements.sort-order=asc
 ## Serverless 
 https://caylent.com/serverless-ci-cd-on-the-aws-cloud 
+
+
 # People websites
 ## Milap Newpane
  https://milapneupane.com.np/category/aws/
@@ -31,3 +33,4 @@ https://caylent.com/serverless-ci-cd-on-the-aws-cloud
 https://www.youtube.com/playlist?list=PLBGx66SQNZ8a_y_CMLHchyHz_R6-6i-i_
  https://www.youtube.com/playlist?list=PLCbzEkWetVXwfPtrQ8CFFEeWFSkIMGuDO
  https://www.youtube.com/playlist?list=PL9JhaNh5QrVkXwBWfkM1fGI-qxGM-vXGy
+
