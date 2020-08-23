@@ -34,3 +34,5 @@ https://www.youtube.com/playlist?list=PLBGx66SQNZ8a_y_CMLHchyHz_R6-6i-i_
  https://www.youtube.com/playlist?list=PLCbzEkWetVXwfPtrQ8CFFEeWFSkIMGuDO
  https://www.youtube.com/playlist?list=PL9JhaNh5QrVkXwBWfkM1fGI-qxGM-vXGy
 
+# cli tool for aws 
+https://www.npmjs.com/package/aws-cost-saver 
