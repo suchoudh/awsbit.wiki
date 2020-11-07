@@ -1,5 +1,20 @@
 Welcome to the awsbit wiki!
-Wikis provide a place in your repository to lay out the roadmap of your project, show the current status, and document software better, together. 
+
+### Locations in Computer for AWS 
+
+Oreilly lectures 
+/home/rahu/1working1/tryAWS 
+/home/rahu/1working1/anujanagvanshiawsbit
+/home/rahu/1working1/kumaraws
+/home/rahu/1working1/sunilawsbit
+/home/rahu/1working1/SWA
+
+
+
+
+
+
+
 
 This is a new begining
 https://github.com/rclone/rclone # for syncing various clouds.similar to rsync  
