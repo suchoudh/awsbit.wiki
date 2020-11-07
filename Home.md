@@ -2,12 +2,12 @@ Welcome to the awsbit wiki!
 
 ### Locations in Computer for AWS 
 
-Oreilly lectures 
-/home/rahu/1working1/tryAWS 
-/home/rahu/1working1/anujanagvanshiawsbit
-/home/rahu/1working1/kumaraws
-/home/rahu/1working1/sunilawsbit
-/home/rahu/1working1/SWA
+* Oreilly lectures 
+* /home/rahu/1working1/tryAWS 
+* /home/rahu/1working1/anujanagvanshiawsbit
+* /home/rahu/1working1/kumaraws
+* /home/rahu/1working1/sunilawsbit
+* /home/rahu/1working1/SWA
 
 
 
