@@ -9,6 +9,9 @@ Welcome to the awsbit wiki!
 * /home/rahu/1working1/sunilawsbit
 * /home/rahu/1working1/SWA
 
+https://aws.amazon.com/s3/sla/ 
+
+Well architected Reliability Pillar WhitePaper Pages 54-58 (https://d1.awsstatic.com/whitepapers/architecture/AWS-Reliability-Pillar.pdf)
 
 
 
