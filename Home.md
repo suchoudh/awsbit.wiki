@@ -8,6 +8,7 @@ Welcome to the awsbit wiki!
 * /home/rahu/1working1/kumaraws
 * /home/rahu/1working1/sunilawsbit
 * /home/rahu/1working1/SWA
+* ~/working1/2237_AWS_ExamCert 
 
 https://aws.amazon.com/s3/sla/ 
 
