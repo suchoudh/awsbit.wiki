@@ -1,5 +1,11 @@
 Welcome to the awsbit wiki!
 
+### Running awscli ( just aws Actually) 
+rahu@rahu:~$ aws --version
+aws-cli/1.18.173 Python/3.8.5 Linux/4.15.0-112-generic botocore/1.19.13
+rahu@rahu:~$ 
+
+
 ### Locations in Computer for AWS 
 
 * Oreilly lectures 
