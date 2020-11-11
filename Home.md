@@ -1,13 +1,26 @@
 Welcome to the awsbit wiki!
 https://aws.amazon.com/ec2/getting-started/ 
 * 1. 1. 1. product detail
-* 1. 1. 1. pricing
-* 1. 1. 1. getting-started
+* 1. 1. 1. pricing  https://aws.amazon.com/economics/
+* 1. 1. 1. getting-started  https://aws.amazon.com/whitepapers/?achp_addrcs5&?whitepapers-main.sort-by=item.additionalFields.sortDate&cards-all.sort-order=desc&awsf.whitepapers-content-type=content-type%23reference-arch-diagram&whitepapers-main.sort-order=desc  
 * 1. 1. 1. resources
 * 1. 1. 1. faq
 * 1. 1. 1. slas --> VIP must study 
 * 1. 1. 1. API reference guide --> VIP 
 https://aws.amazon.com/architecture/
+https://aws.amazon.com/whitepapers/?achp_addrcs3
+https://aws.amazon.com/solutions/?achp_addrcs4
+
+Monthly pdf - https://aws.amazon.com/whitepapers/kindle/?achp_addrcs7 
+
+Video from users ( This is my architecture)  https://aws.amazon.com/this-is-my-architecture/?achp_addrcs6&tma.sort-by=item.additionalFields.airDate&tma.sort-order=desc 
+
+Ramp up guides (PDF with links)  https://d1.awsstatic.com/training-and-certification/ramp-up_guides/Ramp-Up_Guide_Architect.pdf?achp_addrcs7 
+
+Architecture monthly : https://aws.amazon.com/whitepapers/kindle/?achp_addrcs7 
+
+Whitepapers and guides : https://aws.amazon.com/whitepapers/?achp_addrcs5&?whitepapers-main.sort-by=item.additionalFields.sortDate&cards-all.sort-order=desc&awsf.whitepapers-content-type=content-type%23reference-arch-diagram&whitepapers-main.sort-order=desc 
+
 
 
 ### Running awscli ( just aws Actually) 
