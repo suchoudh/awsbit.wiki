@@ -1,5 +1,7 @@
 Welcome to the awsbit wiki!
-https://aws.amazon.com/ec2/getting-started/ 
+* https://aws.amazon.com/ec2/getting-started/ 
+* https://aws.amazon.com/marketplace  - solutions made using aws services 
+
 * 1. 1. 1. product detail
 * 1. 1. 1. pricing  https://aws.amazon.com/economics/
 * 1. 1. 1. getting-started  https://aws.amazon.com/whitepapers/?achp_addrcs5&?whitepapers-main.sort-by=item.additionalFields.sortDate&cards-all.sort-order=desc&awsf.whitepapers-content-type=content-type%23reference-arch-diagram&whitepapers-main.sort-order=desc  
