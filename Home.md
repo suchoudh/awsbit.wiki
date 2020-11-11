@@ -7,7 +7,7 @@ Welcome to the awsbit wiki!
 * aws startup blog --> activate blog 1500 $ can get 
 * aws partner blog 
 * aws official blog -- > all services blog 
-* 
+* https://www.aws.training/  ( exam readiness ) 
 
 
 
