@@ -1,4 +1,8 @@
 Welcome to the awsbit wiki!
+
+https://www.wiley.com/en-us/AWS+Certified+Solutions+Architect+Official+Study+Guide%3A+Associate+Exam-p-9781119138556#extra-section
+
+
 ## Blogs 
 * https://aws.amazon.com/blogs/aws/ 
 * application mgmt blogs - 
