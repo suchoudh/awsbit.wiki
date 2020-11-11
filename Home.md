@@ -1,4 +1,17 @@
 Welcome to the awsbit wiki!
+## Blogs 
+* https://aws.amazon.com/blogs/aws/ 
+* application mgmt blogs - 
+* securty blog 
+* Python aws 
+* aws startup blog --> activate blog 1500 $ can get 
+* aws partner blog 
+* aws official blog -- > all services blog 
+* 
+
+
+
+
 * https://aws.amazon.com/ec2/getting-started/ 
 * https://aws.amazon.com/marketplace  - solutions made using aws services 
 
