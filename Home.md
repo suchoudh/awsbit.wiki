@@ -1,11 +1,12 @@
 Welcome to the awsbit wiki!
 https://aws.amazon.com/ec2/getting-started/ 
-product detail
-pricing
-getting-started
-resources
-faq
-slas --> VIP must study 
+* 1. 1. 1. product detail
+* 1. 1. 1. pricing
+* 1. 1. 1. getting-started
+* 1. 1. 1. resources
+* 1. 1. 1. faq
+* 1. 1. 1. slas --> VIP must study 
+* 1. 1. 1. API reference guide --> VIP 
 
 ### Running awscli ( just aws Actually) 
 rahu@rahu:~$ aws --version
