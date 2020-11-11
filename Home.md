@@ -7,6 +7,8 @@ https://aws.amazon.com/ec2/getting-started/
 * 1. 1. 1. faq
 * 1. 1. 1. slas --> VIP must study 
 * 1. 1. 1. API reference guide --> VIP 
+https://aws.amazon.com/architecture/
+
 
 ### Running awscli ( just aws Actually) 
 rahu@rahu:~$ aws --version
