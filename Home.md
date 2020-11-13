@@ -3,6 +3,8 @@ Welcome to the awsbit wiki!
 https://ec2instances.info/   check iops etc stuff Day 2 chad smith 45 min 
 https://aws.amazon.com/solutions/case-studies/pinterest/  - casestudies check netflix 
 
+https://docs.aws.amazon.com/autoscaling/ec2/APIReference/API_AutoScalingGroup.html
+
 ===
 #Exam guide
 https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS_Certified_Solutions_Architect_Associate-Exam_Guide_EN_1.8.pdf
