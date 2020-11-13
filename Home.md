@@ -1,6 +1,8 @@
 Welcome to the awsbit wiki!
 https://www.duckbillgroup.com/services/aws-cost-optimization/
 
+https://docs.aws.amazon.com/acm-pca/latest/userguide/PcaExternalRoot.html
+
 Chad Smith - MOnitoring strategies. 
 https://aws.amazon.com/compliance/hipaa-compliance/  medical data compliance. 
 
