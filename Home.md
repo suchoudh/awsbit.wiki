@@ -1,6 +1,8 @@
 Welcome to the awsbit wiki!
 https://www.duckbillgroup.com/services/aws-cost-optimization/
 
+https://www.metricly.com/view-manage-individual-aws-ec2-costs/
+
 https://docs.aws.amazon.com/acm-pca/latest/userguide/PcaExternalRoot.html
 
 Chad Smith - MOnitoring strategies. 
