@@ -1,5 +1,7 @@
 Welcome to the awsbit wiki!
 
+
+https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html
 https://ec2instances.info/   check iops etc stuff Day 2 chad smith 45 min 
 https://aws.amazon.com/solutions/case-studies/pinterest/  - casestudies check netflix 
 
