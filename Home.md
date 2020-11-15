@@ -1,4 +1,10 @@
 Welcome to the awsbit wiki!
+## Colour Codes 
+
+App services - Pink 
+DB tier and cacheing - light blue 
+Storage - green 
+web tier/costing  - purple 
 
 
 https://wellarchitectedlabs.com/
