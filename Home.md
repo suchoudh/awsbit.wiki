@@ -1,10 +1,15 @@
 Welcome to the awsbit wiki!
+
+
+https://asecure.cloud/p/securevpc/
+
+
 ## Colour Codes 
 
-App services - Pink 
-DB tier and cacheing - light blue 
-Storage - green 
-web tier/costing  - purple 
+* App services - Pink 
+* DB tier and cacheing - light blue 
+* Storage - green 
+* web tier/costing  - purple 
 
 
 https://wellarchitectedlabs.com/
