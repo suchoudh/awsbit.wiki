@@ -1,4 +1,6 @@
 Welcome to the awsbit wiki!
+https://www.dynamodbbook.com/?preview=true
+
 
 
 https://asecure.cloud/p/securevpc/
