@@ -1,3 +1,5 @@
+https://gitlab.com/kenichi.shibata/book/  ( Explore gitlab as well ) 
+
 Welcome to the awsbit wiki!
 https://www.dynamodbbook.com/?preview=true
 
