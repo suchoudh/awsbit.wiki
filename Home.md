@@ -1,6 +1,12 @@
 https://gitlab.com/kenichi.shibata/book/  ( Explore gitlab as well ) 
 
 Welcome to the awsbit wiki!
+https://aws.amazon.com/certification/coming-soon/
+https://aws.amazon.com/new/
+https://github.com/awslabs/
+https://www.wellarchitectedlabs.com/
+
+
 https://www.dynamodbbook.com/?preview=true
 
 [[S3]]
