@@ -1,3 +1,5 @@
+https://aws.amazon.com/training/digital/?cta=tctopbanner
+
 Flashcards https://cloudbite.attejuvonen.fi/ 
 
 https://gitlab.com/kenichi.shibata/book/  ( Explore gitlab as well ) 
